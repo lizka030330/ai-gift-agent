@@ -1,0 +1,400 @@
+{
+  "at": "2026-11-29T20:23:15.247Z",
+  "model": "gemini-3.5-flash-lite",
+  "agent": {
+    "answerable": 25,
+    "citeHitRate": 0.68,
+    "unanswerable": 5,
+    "correctRefusalRate": 1,
+    "falseRefusals": 7,
+    "failures": 0
+  },
+  "baseline": {
+    "answerable": 25,
+    "citeHitRate": 0.96,
+    "unanswerable": 5,
+    "correctRefusalRate": 0,
+    "falseRefusals": 0,
+    "failures": 0
+  },
+  "usage": {
+    "inputTokens": 114340,
+    "cachedTokens": 0,
+    "outputTokens": 9538
+  },
+  "usd": 0.058147,
+  "p50": 2046,
+  "rows": [
+    {
+      "id": "q-01",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "christmas"
+      ],
+      "hit": true,
+      "steps": 2,
+      "ms": 2263,
+      "usd": 0.0016089
+    },
+    {
+      "id": "q-02",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "st-nicholas",
+        "st-nicholas-day"
+      ],
+      "hit": true,
+      "steps": 4,
+      "ms": 5430,
+      "usd": 0.0059243
+    },
+    {
+      "id": "q-03",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "santa-claus",
+        "st-nicholas"
+      ],
+      "hit": true,
+      "steps": 2,
+      "ms": 2152,
+      "usd": 0.0017196
+    },
+    {
+      "id": "q-04",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "st-nicholas",
+        "st-nicholas-day"
+      ],
+      "hit": true,
+      "steps": 2,
+      "ms": 2306,
+      "usd": 0.0020307
+    },
+    {
+      "id": "q-05",
+      "answerable": true,
+      "status": "ok",
+      "refused": true,
+      "citedDocs": [],
+      "hit": false,
+      "steps": 2,
+      "ms": 1839,
+      "usd": 0.0014683
+    },
+    {
+      "id": "q-06",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "st-nicholas-day"
+      ],
+      "hit": true,
+      "steps": 2,
+      "ms": 2187,
+      "usd": 0.0014199
+    },
+    {
+      "id": "q-07",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "hanukkah"
+      ],
+      "hit": true,
+      "steps": 2,
+      "ms": 2255,
+      "usd": 0.001483
+    },
+    {
+      "id": "q-08",
+      "answerable": true,
+      "status": "ok",
+      "refused": true,
+      "citedDocs": [],
+      "hit": false,
+      "steps": 2,
+      "ms": 1894,
+      "usd": 0.0013245
+    },
+    {
+      "id": "q-09",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "wedding-anniversary"
+      ],
+      "hit": true,
+      "steps": 2,
+      "ms": 2171,
+      "usd": 0.0018489
+    },
+    {
+      "id": "q-10",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "wedding-anniversary"
+      ],
+      "hit": true,
+      "steps": 2,
+      "ms": 2198,
+      "usd": 0.0016428999999999999
+    },
+    {
+      "id": "q-11",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "wedding-anniversary"
+      ],
+      "hit": true,
+      "steps": 3,
+      "ms": 7981,
+      "usd": 0.0088971
+    },
+    {
+      "id": "q-12",
+      "answerable": true,
+      "status": "ok",
+      "refused": true,
+      "citedDocs": [],
+      "hit": false,
+      "steps": 2,
+      "ms": 2046,
+      "usd": 0.0013049
+    },
+    {
+      "id": "q-13",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "pysanka"
+      ],
+      "hit": true,
+      "steps": 2,
+      "ms": 2162,
+      "usd": 0.0016449999999999998
+    },
+    {
+      "id": "q-14",
+      "answerable": true,
+      "status": "ok",
+      "refused": true,
+      "citedDocs": [],
+      "hit": false,
+      "steps": 2,
+      "ms": 1935,
+      "usd": 0.0011981
+    },
+    {
+      "id": "q-15",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "valentines-day"
+      ],
+      "hit": true,
+      "steps": 2,
+      "ms": 1945,
+      "usd": 0.0013162999999999998
+    },
+    {
+      "id": "q-16",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "valentines-day"
+      ],
+      "hit": true,
+      "steps": 2,
+      "ms": 2038,
+      "usd": 0.0014242
+    },
+    {
+      "id": "q-17",
+      "answerable": true,
+      "status": "ok",
+      "refused": true,
+      "citedDocs": [],
+      "hit": false,
+      "steps": 2,
+      "ms": 1956,
+      "usd": 0.0013428
+    },
+    {
+      "id": "q-18",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "chinese-new-year",
+        "new-year"
+      ],
+      "hit": false,
+      "steps": 3,
+      "ms": 3688,
+      "usd": 0.0033473
+    },
+    {
+      "id": "q-19",
+      "answerable": true,
+      "status": "ok",
+      "refused": true,
+      "citedDocs": [],
+      "hit": false,
+      "steps": 2,
+      "ms": 1788,
+      "usd": 0.0013334
+    },
+    {
+      "id": "q-20",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "korovai"
+      ],
+      "hit": true,
+      "steps": 2,
+      "ms": 1929,
+      "usd": 0.0015114
+    },
+    {
+      "id": "q-21",
+      "answerable": false,
+      "status": "ok",
+      "refused": true,
+      "citedDocs": [],
+      "hit": true,
+      "steps": 2,
+      "ms": 1810,
+      "usd": 0.0012897999999999998
+    },
+    {
+      "id": "q-22",
+      "answerable": false,
+      "status": "ok",
+      "refused": true,
+      "citedDocs": [],
+      "hit": true,
+      "steps": 2,
+      "ms": 1843,
+      "usd": 0.0012837999999999999
+    },
+    {
+      "id": "q-23",
+      "answerable": false,
+      "status": "ok",
+      "refused": true,
+      "citedDocs": [],
+      "hit": true,
+      "steps": 2,
+      "ms": 1635,
+      "usd": 0.001126
+    },
+    {
+      "id": "q-24",
+      "answerable": false,
+      "status": "ok",
+      "refused": true,
+      "citedDocs": [],
+      "hit": true,
+      "steps": 2,
+      "ms": 1614,
+      "usd": 0.0011749999999999998
+    },
+    {
+      "id": "q-25",
+      "answerable": false,
+      "status": "ok",
+      "refused": true,
+      "citedDocs": [],
+      "hit": true,
+      "steps": 2,
+      "ms": 1972,
+      "usd": 0.0011684
+    },
+    {
+      "id": "a-01",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "valentines-day"
+      ],
+      "hit": true,
+      "steps": 2,
+      "ms": 2358,
+      "usd": 0.0018457
+    },
+    {
+      "id": "a-02",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "hanukkah"
+      ],
+      "hit": true,
+      "steps": 2,
+      "ms": 1942,
+      "usd": 0.0014526
+    },
+    {
+      "id": "a-03",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "wedding-anniversary"
+      ],
+      "hit": true,
+      "steps": 2,
+      "ms": 2459,
+      "usd": 0.0019813
+    },
+    {
+      "id": "a-04",
+      "answerable": true,
+      "status": "ok",
+      "refused": true,
+      "citedDocs": [],
+      "hit": false,
+      "steps": 2,
+      "ms": 1943,
+      "usd": 0.0013360999999999998
+    },
+    {
+      "id": "a-05",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "st-nicholas",
+        "st-nicholas-day"
+      ],
+      "hit": true,
+      "steps": 2,
+      "ms": 2254,
+      "usd": 0.0016968
+    }
+  ]
+}

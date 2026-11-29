@@ -1,0 +1,139 @@
+{
+  "at": "2026-11-29T20:25:24.675Z",
+  "model": "gemini-3.5-flash-lite",
+  "agent": {
+    "answerable": 7,
+    "citeHitRate": 0.714,
+    "unanswerable": 0,
+    "correctRefusalRate": 0,
+    "falseRefusals": 2,
+    "failures": 0
+  },
+  "baseline": {
+    "answerable": 7,
+    "citeHitRate": 0.857,
+    "unanswerable": 0,
+    "correctRefusalRate": 0,
+    "falseRefusals": 0,
+    "failures": 0
+  },
+  "usage": {
+    "inputTokens": 24480,
+    "cachedTokens": 0,
+    "outputTokens": 1873
+  },
+  "usd": 0.012026499999999999,
+  "p50": 2238,
+  "rows": [
+    {
+      "id": "q-05",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "st-nicholas-day"
+      ],
+      "hit": true,
+      "steps": 2,
+      "searches": [
+        "Миколай бідним подарунки XI століття"
+      ],
+      "ms": 2656,
+      "usd": 0.001768
+    },
+    {
+      "id": "q-08",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "eid-al-adha"
+      ],
+      "hit": true,
+      "steps": 2,
+      "searches": [
+        "Курбан-байрам м'ясо жертовної тварини"
+      ],
+      "ms": 2762,
+      "usd": 0.0022059000000000002
+    },
+    {
+      "id": "q-12",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "pysanka"
+      ],
+      "hit": true,
+      "steps": 2,
+      "searches": [
+        "писанка крашанка відмінність різниця"
+      ],
+      "ms": 2238,
+      "usd": 0.0017758000000000001
+    },
+    {
+      "id": "q-14",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "potlatch"
+      ],
+      "hit": true,
+      "steps": 2,
+      "searches": [
+        "потлач статус родини"
+      ],
+      "ms": 2077,
+      "usd": 0.0014202999999999998
+    },
+    {
+      "id": "q-17",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "santa-claus",
+        "st-nicholas",
+        "st-nicholas-day"
+      ],
+      "hit": true,
+      "steps": 2,
+      "searches": [
+        "святий Миколай Санта-Клаус подарунки дітям будинок"
+      ],
+      "ms": 2542,
+      "usd": 0.0021379
+    },
+    {
+      "id": "q-19",
+      "answerable": true,
+      "status": "ok",
+      "refused": true,
+      "citedDocs": [],
+      "hit": false,
+      "steps": 2,
+      "searches": [
+        "день народження ранок дитина дарували"
+      ],
+      "ms": 1943,
+      "usd": 0.0013177999999999998
+    },
+    {
+      "id": "a-04",
+      "answerable": true,
+      "status": "ok",
+      "refused": true,
+      "citedDocs": [],
+      "hit": false,
+      "steps": 2,
+      "searches": [
+        "Дівалі подарунки"
+      ],
+      "ms": 1952,
+      "usd": 0.0014007999999999998
+    }
+  ]
+}

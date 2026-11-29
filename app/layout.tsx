@@ -4,8 +4,8 @@ import type { ReactNode } from 'react';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Агентна інженерія — стартовий шаблон',
-  description: 'Стартовий репозиторій курсу «Агентна інженерія».',
+  title: 'Що подарувати? — агент із порадами за традиціями',
+  description: 'Курсова робота: агент радить подарунки за статтями Вікіпедії про традиції, з джерелами.',
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {

@@ -1,0 +1,510 @@
+{
+  "at": "2026-11-29T20:28:15.583Z",
+  "model": "gemini-3.5-flash-lite",
+  "agent": {
+    "answerable": 25,
+    "citeHitRate": 0.84,
+    "unanswerable": 5,
+    "correctRefusalRate": 1,
+    "falseRefusals": 2,
+    "failures": 0
+  },
+  "baseline": {
+    "answerable": 25,
+    "citeHitRate": 0.96,
+    "unanswerable": 5,
+    "correctRefusalRate": 0,
+    "falseRefusals": 0,
+    "failures": 0
+  },
+  "usage": {
+    "inputTokens": 149488,
+    "cachedTokens": 2022,
+    "outputTokens": 7931
+  },
+  "usd": 0.0646739,
+  "p50": 2395,
+  "rows": [
+    {
+      "id": "q-01",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "christmas"
+      ],
+      "hit": true,
+      "steps": 2,
+      "searches": [
+        "волхви новонародженому Христу подарунки"
+      ],
+      "ms": 2513,
+      "usd": 0.0019106
+    },
+    {
+      "id": "q-02",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "st-nicholas",
+        "st-nicholas-day"
+      ],
+      "hit": true,
+      "steps": 2,
+      "searches": [
+        "Миколай неслухняним дітям різка вугілля"
+      ],
+      "ms": 3068,
+      "usd": 0.0023553000000000003
+    },
+    {
+      "id": "q-03",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "st-nicholas"
+      ],
+      "hit": false,
+      "steps": 2,
+      "searches": [
+        "Чехія Словаччина різдвяні подарунки дітям"
+      ],
+      "ms": 2049,
+      "usd": 0.0016703
+    },
+    {
+      "id": "q-04",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "st-nicholas",
+        "st-nicholas-day"
+      ],
+      "hit": true,
+      "steps": 2,
+      "searches": [
+        "День святого Миколая традиція подарунки"
+      ],
+      "ms": 3095,
+      "usd": 0.0025831
+    },
+    {
+      "id": "q-05",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "st-nicholas-day"
+      ],
+      "hit": true,
+      "steps": 2,
+      "searches": [
+        "XI столітті дарувати бідним святого Миколая"
+      ],
+      "ms": 2121,
+      "usd": 0.0015645
+    },
+    {
+      "id": "q-06",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "st-nicholas-day"
+      ],
+      "hit": true,
+      "steps": 2,
+      "searches": [
+        "День святого Миколая подарунки"
+      ],
+      "ms": 2155,
+      "usd": 0.0014954
+    },
+    {
+      "id": "q-07",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "hanukkah"
+      ],
+      "hit": true,
+      "steps": 2,
+      "searches": [
+        "Ханука ханука ґелт звичай походження"
+      ],
+      "ms": 2340,
+      "usd": 0.0016555999999999997
+    },
+    {
+      "id": "q-08",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "eid-al-adha"
+      ],
+      "hit": true,
+      "steps": 2,
+      "searches": [
+        "Курбан-байрам м'ясо розподіл"
+      ],
+      "ms": 2253,
+      "usd": 0.0018993999999999999
+    },
+    {
+      "id": "q-09",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "wedding-anniversary"
+      ],
+      "hit": true,
+      "steps": 2,
+      "searches": [
+        "німецькій традиції 25 50 річницю шлюбу"
+      ],
+      "ms": 2312,
+      "usd": 0.0017934
+    },
+    {
+      "id": "q-10",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "wedding-anniversary"
+      ],
+      "hit": true,
+      "steps": 2,
+      "searches": [
+        "Німеччина 1859 селянське життя 25 річчя шлюбу подарунки"
+      ],
+      "ms": 2103,
+      "usd": 0.0016640000000000001
+    },
+    {
+      "id": "q-11",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "wedding-anniversary"
+      ],
+      "hit": true,
+      "steps": 2,
+      "searches": [
+        "чавунне весілля подарунки"
+      ],
+      "ms": 2508,
+      "usd": 0.0020118
+    },
+    {
+      "id": "q-12",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "pysanka"
+      ],
+      "hit": true,
+      "steps": 2,
+      "searches": [
+        "писанка крашанка відмінність різниця"
+      ],
+      "ms": 2295,
+      "usd": 0.0017966
+    },
+    {
+      "id": "q-13",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "pysanka"
+      ],
+      "hit": true,
+      "steps": 2,
+      "searches": [
+        "писанку подарувати означало"
+      ],
+      "ms": 2157,
+      "usd": 0.0014226
+    },
+    {
+      "id": "q-14",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "potlatch"
+      ],
+      "hit": true,
+      "steps": 2,
+      "searches": [
+        "потлач статус родини"
+      ],
+      "ms": 2139,
+      "usd": 0.0014661000000000001
+    },
+    {
+      "id": "q-15",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "valentines-day"
+      ],
+      "hit": true,
+      "steps": 2,
+      "searches": [
+        "день святого валентина подарунок коханому дівчина"
+      ],
+      "ms": 2106,
+      "usd": 0.0015092
+    },
+    {
+      "id": "q-16",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "valentines-day"
+      ],
+      "hit": true,
+      "steps": 2,
+      "searches": [
+        "День святого Валентина Італія подарунки обов'язок"
+      ],
+      "ms": 2097,
+      "usd": 0.0015884
+    },
+    {
+      "id": "q-17",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "santa-claus",
+        "st-nicholas",
+        "st-nicholas-day"
+      ],
+      "hit": true,
+      "steps": 2,
+      "searches": [
+        "святий Миколай кладе подарунки дітям Санта-Клаус потрапляє в будинок"
+      ],
+      "ms": 2395,
+      "usd": 0.0020016
+    },
+    {
+      "id": "q-18",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "new-year"
+      ],
+      "hit": false,
+      "steps": 3,
+      "searches": [
+        "Дівалі обмін подарунками",
+        "китайський Новий рік купують перед Новим роком"
+      ],
+      "ms": 3451,
+      "usd": 0.0032979999999999997
+    },
+    {
+      "id": "q-19",
+      "answerable": true,
+      "status": "ok",
+      "refused": true,
+      "citedDocs": [],
+      "hit": false,
+      "steps": 3,
+      "searches": [
+        "день народження ранок дитина дарували",
+        "ранок дитині день народження подарунок"
+      ],
+      "ms": 3331,
+      "usd": 0.0028783000000000003
+    },
+    {
+      "id": "q-20",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "korovai"
+      ],
+      "hit": true,
+      "steps": 2,
+      "searches": [
+        "коровай подяка молодим гості"
+      ],
+      "ms": 2195,
+      "usd": 0.0015741000000000002
+    },
+    {
+      "id": "q-21",
+      "answerable": false,
+      "status": "ok",
+      "refused": true,
+      "citedDocs": [],
+      "hit": true,
+      "steps": 4,
+      "searches": [
+        "хрестини дарують",
+        "хрещення подарунок",
+        "хрестинах дарують"
+      ],
+      "ms": 4116,
+      "usd": 0.0043739
+    },
+    {
+      "id": "q-22",
+      "answerable": false,
+      "status": "ok",
+      "refused": true,
+      "citedDocs": [],
+      "hit": true,
+      "steps": 3,
+      "searches": [
+        "весілля конверт гроші Україна",
+        "гроші весілля конверт сума"
+      ],
+      "ms": 2848,
+      "usd": 0.0025774
+    },
+    {
+      "id": "q-23",
+      "answerable": false,
+      "status": "ok",
+      "refused": true,
+      "citedDocs": [],
+      "hit": true,
+      "steps": 3,
+      "searches": [
+        "китайці годинник подарунок",
+        "годинник подарунок заборона Китай"
+      ],
+      "ms": 2663,
+      "usd": 0.0026929
+    },
+    {
+      "id": "q-24",
+      "answerable": false,
+      "status": "ok",
+      "refused": true,
+      "citedDocs": [],
+      "hit": true,
+      "steps": 3,
+      "searches": [
+        "учителям на випускний",
+        "подарунки вчителів випускний шкільні свята"
+      ],
+      "ms": 2969,
+      "usd": 0.0028362
+    },
+    {
+      "id": "q-25",
+      "answerable": false,
+      "status": "ok",
+      "refused": true,
+      "citedDocs": [],
+      "hit": true,
+      "steps": 3,
+      "searches": [
+        "похорон Японія квіти подарунки",
+        "похорон Японія квіти"
+      ],
+      "ms": 2814,
+      "usd": 0.0022776
+    },
+    {
+      "id": "a-01",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "valentines-day"
+      ],
+      "hit": true,
+      "steps": 3,
+      "searches": [
+        "День святого Валентина подарунки",
+        "День святого Валентина що дарують франція данія"
+      ],
+      "ms": 3532,
+      "usd": 0.0030383
+    },
+    {
+      "id": "a-02",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "hanukkah"
+      ],
+      "hit": true,
+      "steps": 2,
+      "searches": [
+        "Ханука подарунки"
+      ],
+      "ms": 1949,
+      "usd": 0.0014716
+    },
+    {
+      "id": "a-03",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "wedding-anniversary"
+      ],
+      "hit": true,
+      "steps": 2,
+      "searches": [
+        "25 років шлюбу подарунки"
+      ],
+      "ms": 2344,
+      "usd": 0.0022368
+    },
+    {
+      "id": "a-04",
+      "answerable": true,
+      "status": "ok",
+      "refused": true,
+      "citedDocs": [],
+      "hit": false,
+      "steps": 3,
+      "searches": [
+        "Дівалі подарунки",
+        "Дівалі дарують подарунки"
+      ],
+      "ms": 2874,
+      "usd": 0.0028411
+    },
+    {
+      "id": "a-05",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "st-nicholas",
+        "st-nicholas-day"
+      ],
+      "hit": true,
+      "steps": 2,
+      "searches": [
+        "День святого Миколая подарунки"
+      ],
+      "ms": 2559,
+      "usd": 0.0021898
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 import type { NextConfig } from 'next';
 
 const nextConfig: NextConfig = {
-  // Порожня конфігурація за замовчуванням — навмисно.
-  // Студенти додають сюди налаштування в міру потреби.
+  // Індекс читається з диска в /api/gift — без цього Vercel не покладе його у функцію.
+  outputFileTracingIncludes: { '/api/gift': ['./data/index.json'] },
 };
 
 export default nextConfig;

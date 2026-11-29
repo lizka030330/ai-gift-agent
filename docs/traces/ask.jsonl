@@ -1,0 +1,2 @@
+{"at":"2026-11-29T20:20:32.314Z","request":"подарунок колезі на Різдво","status":"ok","steps":2,"searches":["подарунок колезі на Різдво"],"usage":{"inputTokens":2953,"cachedTokens":0,"outputTokens":117},"usd":0.001178,"ms":2003,"model":"gemini-3.5-flash-lite"}
+{"at":"2026-11-29T20:21:35.568Z","request":"подарунок колезі на Різдво","status":"ok","steps":2,"searches":["Різдво подарунки"],"usage":{"inputTokens":3281,"cachedTokens":0,"outputTokens":160},"usd":0.001384,"ms":2103,"model":"gemini-3.5-flash-lite"}
