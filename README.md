@@ -35,6 +35,7 @@
 | Власний агентний цикл | `src/agent/loop.ts`, `src/gift/advise.ts` | ліміт кроків, бюджет токенів, повтор при невалідній відповіді |
 | Гібридний RAG | `src/rag/`, `scripts/build-index.ts` | BM25 + вектор, RRF k=60, цитати з id фрагментів |
 
+Пояснювальна записка — [`docs/zapyska.md`](docs/zapyska.md).
 Схема — [`docs/architecture.md`](docs/architecture.md), специфікація —
 [`docs/specs/gift-advisor.md`](docs/specs/gift-advisor.md).
 
@@ -45,7 +46,8 @@ npm install
 cp .env.example .env.local   # вписати GEMINI_API_KEY у .env.local
 npx tsx --env-file=.env.local scripts/build-index.ts   # лише якщо змінився corpus/
 npm run dev                  # http://localhost:3000
-npx tsx --env-file=.env.local scripts/ask.ts "подарунок колезі на Різдво"
+npm run ask -- "подарунок колезі на Різдво"   # живий прогін, ~3 с
+npm run eval                 # оцінка, 31 запит, ~2 хв, ≈ $0,09
 npm test && npm run typecheck && npm run lint
 ```
 
