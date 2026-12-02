@@ -1,5 +1,7 @@
 # Що подарувати? — порадник подарунків за традиціями
 
+**Живий сайт:** https://ai-gift-agent-wine.vercel.app · стан: [`/api/health`](https://ai-gift-agent-wine.vercel.app/api/health)
+
 Курсова робота з курсу «Агентна інженерія».
 
 ## Задача
@@ -62,6 +64,6 @@ npm test && npm run typecheck && npm run lint
 1. vercel.com → Add New → Project → імпортувати цей репозиторій (налаштування Next.js за замовчуванням).
 2. Settings → Environment Variables: `GEMINI_API_KEY` (вводить власниця, у репозиторій не потрапляє),
    за бажанням `GIFT_DAILY_USD` (денна стеля, за замовчуванням 1) і `GIFT_AGENT_ENABLED=false` — вимикач.
-3. Після деплою: `/api/health` має повернути `"ready": true`.
+3. Після деплою: `/api/health` має повернути `"ready": true` (перевірено 02.12.2026: `ready: true`, `chunks: 464`, стеля $1).
 
 Захист публічного сайту — `src/gift/guard.ts` (D9): 8 запитів з IP за 10 хв, денна стеля, вимикач.
