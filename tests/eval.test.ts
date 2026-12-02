@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import { docOf, scoreRow, summarize, type EvalQuery } from '../src/gift/eval';
+import { clarifyStats, docOf, scoreRow, summarize, type EvalQuery } from '../src/gift/eval';
 import { recallAtK } from '../src/gift/retrieval-eval';
 
 const q = (must: string[]): EvalQuery => ({ id: 'x', query: 'q', must_cite: must, tags: [], origin: 't' });
@@ -33,6 +33,20 @@ describe('оцінка', () => {
       scoreRow(q([]), 'budget', false, []),
     ]);
     expect(s).toEqual({ answerable: 2, citeHitRate: 0.5, unanswerable: 2, correctRefusalRate: 0.5, falseRefusals: 1, failures: 1 });
+  });
+});
+
+describe('уточнення (clarify)', () => {
+  const c: EvalQuery = { id: 'c', query: 'подарунок мамі', must_cite: [], tags: ['clarify'], origin: 't' };
+  it('на розмитому запиті влучання — лише уточнення; на звичайному уточнення — промах', () => {
+    expect(scoreRow(c, 'ok', false, [], true).hit).toBe(true);
+    expect(scoreRow(c, 'ok', true, [], false).hit).toBe(false);
+    expect(scoreRow(q(['a']), 'ok', false, [], true).hit).toBe(false);
+  });
+  it('clarify-запити не входять у відмови, а зайві уточнення рахуються окремо', () => {
+    const rows = [scoreRow(c, 'ok', false, [], true), scoreRow(q([]), 'ok', true, []), scoreRow(q(['a']), 'ok', false, [], true)];
+    expect(summarize(rows).unanswerable).toBe(1);
+    expect(clarifyStats(rows)).toEqual({ clarify: 1, clarifyRate: 1, unneededClarify: 1 });
   });
 });
 

@@ -20,7 +20,12 @@ export interface EvalRow {
   readonly refused: boolean;
   readonly citedDocs: string[];
   readonly hit: boolean;
+  /** Запит із теґом clarify: правильна поведінка — уточнити нагоду (D8). */
+  readonly expectsClarify: boolean;
+  readonly clarified: boolean;
 }
+
+const rate = (n: number, d: number): number => (d === 0 ? 0 : Math.round((n / d) * 1000) / 1000);
 
 export const docOf = (chunkId: string): string => chunkId.split('#')[0] ?? chunkId;
 
@@ -30,12 +35,21 @@ export function citedDocsOf(r: AdviceResult): string[] {
   return [...new Set(ids.map(docOf))].sort();
 }
 
-export function scoreRow(q: EvalQuery, status: string, refused: boolean, citedDocs: readonly string[]): EvalRow {
+export function scoreRow(q: EvalQuery, status: string, refused: boolean, citedDocs: readonly string[], clarified = false): EvalRow {
   const answerable = q.must_cite.length > 0;
-  const hit = answerable
-    ? status === 'ok' && !refused && q.must_cite.every((d) => citedDocs.includes(d))
-    : status === 'ok' && refused;
-  return { id: q.id, answerable, status, refused, citedDocs: [...citedDocs], hit };
+  const expectsClarify = q.tags.includes('clarify');
+  const hit = expectsClarify
+    ? status === 'ok' && clarified
+    : answerable
+      ? status === 'ok' && !refused && !clarified && q.must_cite.every((d) => citedDocs.includes(d))
+      : status === 'ok' && refused;
+  return { id: q.id, answerable, status, refused, citedDocs: [...citedDocs], hit, expectsClarify, clarified };
+}
+
+/** Уточнення: частка правильних на запитах clarify і зайві уточнення на решті. */
+export function clarifyStats(rows: readonly EvalRow[]): { readonly clarify: number; readonly clarifyRate: number; readonly unneededClarify: number } {
+  const c = rows.filter((r) => r.expectsClarify);
+  return { clarify: c.length, clarifyRate: rate(c.filter((r) => r.hit).length, c.length), unneededClarify: rows.filter((r) => !r.expectsClarify && r.clarified).length };
 }
 
 export interface Summary {
@@ -47,11 +61,10 @@ export interface Summary {
   readonly failures: number;
 }
 
-const rate = (n: number, d: number): number => (d === 0 ? 0 : Math.round((n / d) * 1000) / 1000);
 
 export function summarize(rows: readonly EvalRow[]): Summary {
-  const a = rows.filter((r) => r.answerable);
-  const u = rows.filter((r) => !r.answerable);
+  const a = rows.filter((r) => r.answerable && !r.expectsClarify);
+  const u = rows.filter((r) => !r.answerable && !r.expectsClarify);
   return {
     answerable: a.length,
     citeHitRate: rate(a.filter((r) => r.hit).length, a.length),

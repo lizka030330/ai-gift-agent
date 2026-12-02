@@ -137,4 +137,32 @@ describe('adviseGift — наскрізний сценарій', () => {
     const r = await adviseGift('подарунок на Різдво', { model, index: await makeIndex(), embedder });
     expect(r.status).toBe('ok');
   });
+
+  it('розмитий запит → уточнення без пошуку; сайт отримує подію кроку', async () => {
+    const ask = { refused: false, summary: 'Уточніть нагоду.', ideas: [], avoid: [], clarify: { question: 'З якої нагоди подарунок?', options: ['День народження', 'Різдво', 'Просто так'] } };
+    const events: string[] = [];
+    const r = await adviseGift('подарунок мамі', { model: scripted([answerTurn(ask)]), index: await makeIndex(), embedder, onEvent: (e) => events.push(e.kind) });
+    expect(r.status).toBe('ok');
+    if (r.status === 'ok') expect(r.advice.clarify?.options).toHaveLength(3);
+    expect(events).toEqual(['think']);
+  });
+
+  it('пошук + дата свята з другого інструмента → дата у відповіді з джерелом', async () => {
+    const holidayFetch = async () => new Response(JSON.stringify([{ date: '2026-12-25', localName: 'Різдво Христове', name: 'Christmas Day' }]), { status: 200 });
+    const datesTurn: ModelTurn = { text: '', calls: [{ id: 'd1', name: 'holiday_dates', input: { country: 'UA', year: 2026 } }], usage };
+    const withDate = { ...GOOD, dates: [{ ref: 'UA-2026-12-25', holiday: 'Різдво' }] };
+    const events: string[] = [];
+    const r = await adviseGift('подарунок колезі на Різдво', {
+      model: scripted([searchTurn('Різдво подарунки'), datesTurn, answerTurn(withDate)]),
+      index: await makeIndex(),
+      embedder,
+      holidayFetch,
+      onEvent: (e) => events.push(e.kind),
+    });
+    expect(r.status).toBe('ok');
+    if (r.status !== 'ok') return;
+    expect(r.dates[0]).toMatchObject({ date: '2026-12-25', officialName: 'Різдво Христове' });
+    expect(r.dates[0]?.source).toContain('date.nager.at');
+    expect(events).toEqual(['think', 'search', 'think', 'dates', 'think']);
+  });
 });

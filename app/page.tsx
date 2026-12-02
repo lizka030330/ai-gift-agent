@@ -1,74 +1,103 @@
 /**
- * Лендінг. Компонування — за мотивами Start Bootstrap «Landing Page» (MIT,
- * https://startbootstrap.github.io/startbootstrap-landing-page/): шапка з формою,
- * три переваги, «як це працює», підвал. Код і стилі написано заново, без Bootstrap.
+ * Лендінг. Початкове компонування — за мотивами Start Bootstrap «Landing Page» (MIT);
+ * у D10 перероблено: темна шапка з формою, два джерела даних, «як працює агент».
+ * Стилі — власні (app/globals.css), без сторонніх бібліотек і шрифтів з мережі.
  */
 import GiftForm from './gift-form';
 
 export const APP_TITLE = 'Що подарувати?';
-export const APP_SUBTITLE = 'Опишіть людину й нагоду — агент порадить подарунок і покаже, звідки це знає.';
+export const APP_SUBTITLE = 'Опишіть людину й нагоду — агент знайде традиції, назве дату свята і покаже, звідки все це знає.';
 
-const FEATURES = [
-  { icon: '📚', title: '25 статей про традиції', text: 'Різдво, весілля, Дівалі, Ханука, етикет — агент шукає лише в них, а не вигадує.' },
-  { icon: '🔗', title: 'Кожна порада з джерелом', text: 'Під кожною ідеєю — цитата і посилання на статтю Вікіпедії, з якої вона взята.' },
-  { icon: '🙅', title: 'Чесне «не знаю»', text: 'Якщо в статтях нічого немає про вашу нагоду, агент так і скаже.' },
+const SOURCES = [
+  {
+    tag: 'RAG · 464 фрагменти',
+    title: '25 статей Вікіпедії',
+    text: 'Різдво, Ханука, Дівалі, весілля, писанка, етикет. Гібридний пошук: за словами (BM25) і за змістом (вектори), злиті через RRF.',
+  },
+  {
+    tag: 'живий API',
+    title: 'Офіційні дати свят',
+    text: 'Nager.Date — державні свята будь-якої країни на рік. Агент сам вирішує, коли його кликати, і показує лише ту дату, яку API справді повернув.',
+  },
 ] as const;
 
 const STEPS = [
-  'Ви пишете, кому і з якої нагоди потрібен подарунок.',
-  'Агент сам вирішує, що шукати, і робить 1–3 пошуки в статтях — за словами і за змістом.',
-  'Він складає 1–3 ідеї та що дарувати не варто, з посиланнями на фрагменти.',
-  'Сервер перевіряє відповідь: формат, і що кожне посилання справді знайшов пошук.',
+  { n: '01', title: 'Розбирає запит', text: 'Якщо нагода незрозуміла — не вгадує, а питає кнопками.' },
+  { n: '02', title: 'Шукає сам', text: '1–3 пошуки в статтях і, для свят, — дата з календаря країни.' },
+  { n: '03', title: 'Пише пораду', text: 'Ідеї та «краще не дарувати» з посиланнями на фрагменти.' },
+  { n: '04', title: 'Перевіряє себе', text: 'Сервер відхиляє цитату чи дату, якої інструменти не видавали.' },
 ] as const;
 
 export default function HomePage() {
   return (
     <>
-      <nav className="nav">
-        <div className="wrap nav-row">
-          <span className="brand">🎁 Gift Agent</span>
-          <a href="#how">Як це працює</a>
+      <header className="hero">
+        <div className="aurora" aria-hidden>
+          <span />
+          <span />
+          <span />
         </div>
-      </nav>
-
-      <header className="masthead">
-        <div className="wrap masthead-inner">
+        <nav className="wrap nav">
+          <span className="brand">
+            <span className="brand-mark" aria-hidden>
+              ✦
+            </span>
+            Gift Agent
+          </span>
+          <div className="nav-links">
+            <a href="#sources">Джерела</a>
+            <a href="#how">Як це працює</a>
+          </div>
+        </nav>
+        <div className="wrap hero-inner">
+          <p className="eyebrow">Агент-порадник · традиції дарування</p>
           <h1>{APP_TITLE}</h1>
           <p className="lead">{APP_SUBTITLE}</p>
           <GiftForm />
         </div>
       </header>
 
-      <section className="features wrap">
-        {FEATURES.map((f) => (
-          <div className="feature" key={f.title}>
-            <div className="feature-icon" aria-hidden>
-              {f.icon}
-            </div>
-            <h3>{f.title}</h3>
-            <p>{f.text}</p>
+      <main>
+        <section id="sources" className="wrap section">
+          <h2 className="section-title">
+            Два джерела, <em>жодної вигадки</em>
+          </h2>
+          <div className="sources">
+            {SOURCES.map((s) => (
+              <article className="source-card" key={s.title}>
+                <span className="pill">{s.tag}</span>
+                <h3>{s.title}</h3>
+                <p>{s.text}</p>
+              </article>
+            ))}
           </div>
-        ))}
-      </section>
+          <p className="fine">
+            Окремо агент дає 2–3 ідеї із загальних знань моделі — вони завжди позначені «без джерела».
+          </p>
+        </section>
 
-      <section id="how" className="how">
-        <div className="wrap">
-          <h2>Як це працює</h2>
-          <ol>
+        <section id="how" className="wrap section">
+          <h2 className="section-title">
+            Як працює <em>агент</em>
+          </h2>
+          <ol className="steps">
             {STEPS.map((s) => (
-              <li key={s}>{s}</li>
+              <li key={s.n}>
+                <span className="step-n">{s.n}</span>
+                <h3>{s.title}</h3>
+                <p>{s.text}</p>
+              </li>
             ))}
           </ol>
-        </div>
-      </section>
+        </section>
+      </main>
 
       <footer className="footer">
         <div className="wrap">
           <p>
-            Тексти: статті української Вікіпедії, ліцензія CC BY-SA 4.0. Модель: Gemini. Курсова робота з дисципліни «Агентна
-            інженерія», 2026.
+            Тексти — українська Вікіпедія, CC BY-SA 4.0. Дати свят — Nager.Date (date.nager.at). Модель — Gemini. Курсова
+            робота з дисципліни «Агентна інженерія», 2026.
           </p>
-          <p>Компонування сторінки — за мотивами Start Bootstrap Landing Page (MIT).</p>
         </div>
       </footer>
     </>

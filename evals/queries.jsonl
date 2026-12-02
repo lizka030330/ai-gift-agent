@@ -29,3 +29,6 @@
 {"id": "a-04", "query": "Що подарувати рідним на Дівалі?", "must_cite": ["diwali"], "tags": ["advice"], "origin": "coursework"}
 {"id": "a-05", "query": "Що подарувати дитині на День святого Миколая?", "must_cite": ["st-nicholas-day"], "tags": ["advice"], "origin": "coursework"}
 {"id": "a-06", "query": "подарунок на новий рік дівчині", "must_cite": ["new-year"], "tags": ["advice", "regression"], "origin": "manual-check 2026-11-29: агент цитував wedding-anniversary"}
+{"id": "c-01", "query": "подарунок мамі", "must_cite": [], "tags": ["clarify"], "origin": "coursework D8: нагоду не названо"}
+{"id": "c-02", "query": "Що подарувати найкращому другу?", "must_cite": [], "tags": ["clarify"], "origin": "coursework D8: нагоду не названо"}
+{"id": "c-03", "query": "хочу щось приємне для колеги", "must_cite": [], "tags": ["clarify"], "origin": "coursework D8: нагоду не названо"}
