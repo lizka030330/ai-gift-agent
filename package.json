@@ -19,7 +19,8 @@
     "sync-skills": "tsx scripts/sync-skills.ts",
     "log:import": "tsx scripts/transcript-to-jsonl.ts",
     "ask": "tsx --env-file=.env.local scripts/ask.ts",
-    "eval": "tsx --env-file=.env.local evals/run.ts"
+    "eval": "tsx --env-file=.env.local evals/run.ts",
+    "stability": "tsx evals/stability.ts"
   },
   "dependencies": {
     "next": "^16.3.4",

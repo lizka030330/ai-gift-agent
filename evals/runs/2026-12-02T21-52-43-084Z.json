@@ -1,0 +1,710 @@
+{
+  "at": "2026-12-02T21:52:43.084Z",
+  "model": "gemini-3.5-flash-lite",
+  "agent": {
+    "answerable": 26,
+    "citeHitRate": 0.846,
+    "unanswerable": 5,
+    "correctRefusalRate": 1,
+    "falseRefusals": 1,
+    "failures": 1
+  },
+  "baseline": {
+    "answerable": 26,
+    "citeHitRate": 0.962,
+    "unanswerable": 5,
+    "correctRefusalRate": 0,
+    "falseRefusals": 0,
+    "failures": 0
+  },
+  "components": {
+    "structuredFirstTry": 0.848,
+    "schemaRejections": 11,
+    "avgSteps": 2.62,
+    "maxSteps": 6,
+    "avgSearches": 1.15,
+    "budgetStops": 1,
+    "withDates": 2
+  },
+  "clarify": {
+    "clarify": 3,
+    "clarifyRate": 0.667,
+    "unneededClarify": 0
+  },
+  "usage": {
+    "inputTokens": 293046,
+    "cachedTokens": 38376,
+    "outputTokens": 14195
+  },
+  "usd": 0.12340129999999999,
+  "p50": 3340,
+  "rows": [
+    {
+      "id": "q-01",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "christmas"
+      ],
+      "hit": true,
+      "expectsClarify": false,
+      "clarified": false,
+      "datesShown": 1,
+      "steps": 3,
+      "searches": [
+        "волхви дари Різдво Христос золото ладан смирна"
+      ],
+      "rejections": 0,
+      "ms": 3340,
+      "usd": 0.0041797
+    },
+    {
+      "id": "q-02",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "st-nicholas",
+        "st-nicholas-day"
+      ],
+      "hit": true,
+      "expectsClarify": false,
+      "clarified": false,
+      "datesShown": 0,
+      "steps": 3,
+      "searches": [
+        "святий Миколай неслухняним дітям річці різка уголь"
+      ],
+      "rejections": 0,
+      "ms": 3608,
+      "usd": 0.0045387
+    },
+    {
+      "id": "q-03",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "santa-claus"
+      ],
+      "hit": true,
+      "expectsClarify": false,
+      "clarified": false,
+      "datesShown": 0,
+      "steps": 2,
+      "searches": [
+        "Чехія Словаччина різдвяні подарунки дітям хто приносить"
+      ],
+      "rejections": 0,
+      "ms": 2531,
+      "usd": 0.0027621
+    },
+    {
+      "id": "q-04",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "st-nicholas-day"
+      ],
+      "hit": true,
+      "expectsClarify": false,
+      "clarified": false,
+      "datesShown": 0,
+      "steps": 2,
+      "searches": [
+        "День святого Миколая традиція подарунків походження що дарували"
+      ],
+      "rejections": 0,
+      "ms": 3481,
+      "usd": 0.0035494
+    },
+    {
+      "id": "q-05",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "st-nicholas-day"
+      ],
+      "hit": true,
+      "expectsClarify": false,
+      "clarified": false,
+      "datesShown": 0,
+      "steps": 3,
+      "searches": [
+        "Миколай бідним подарунки XI століття",
+        "XI столітті християнські черниці в Бельгії та Франції"
+      ],
+      "rejections": 0,
+      "ms": 4198,
+      "usd": 0.0046676999999999995
+    },
+    {
+      "id": "q-06",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "st-nicholas-day"
+      ],
+      "hit": true,
+      "expectsClarify": false,
+      "clarified": false,
+      "datesShown": 0,
+      "steps": 3,
+      "searches": [
+        "День святого Миколая подарунки позначають"
+      ],
+      "rejections": 0,
+      "ms": 3169,
+      "usd": 0.0038238
+    },
+    {
+      "id": "q-07",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "hanukkah"
+      ],
+      "hit": true,
+      "expectsClarify": false,
+      "clarified": false,
+      "datesShown": 0,
+      "steps": 2,
+      "searches": [
+        "Ханука ґелт звичай походження"
+      ],
+      "rejections": 0,
+      "ms": 2982,
+      "usd": 0.002805
+    },
+    {
+      "id": "q-08",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "eid-al-adha"
+      ],
+      "hit": true,
+      "expectsClarify": false,
+      "clarified": false,
+      "datesShown": 0,
+      "steps": 3,
+      "searches": [
+        "Курбан-байрам м'ясо розподіл подарунки"
+      ],
+      "rejections": 0,
+      "ms": 3472,
+      "usd": 0.0038611
+    },
+    {
+      "id": "q-09",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "wedding-anniversary"
+      ],
+      "hit": true,
+      "expectsClarify": false,
+      "clarified": false,
+      "datesShown": 0,
+      "steps": 2,
+      "searches": [
+        "німецька традиція 25 50 річниця весілля подарунки"
+      ],
+      "rejections": 0,
+      "ms": 3071,
+      "usd": 0.0032874999999999996
+    },
+    {
+      "id": "q-10",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "wedding-anniversary"
+      ],
+      "hit": true,
+      "expectsClarify": false,
+      "clarified": false,
+      "datesShown": 0,
+      "steps": 2,
+      "searches": [
+        "25 річниця шлюбу Німеччина селянське життя 1859 подарунок"
+      ],
+      "rejections": 0,
+      "ms": 2965,
+      "usd": 0.0029992
+    },
+    {
+      "id": "q-11",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "wedding-anniversary"
+      ],
+      "hit": true,
+      "expectsClarify": false,
+      "clarified": false,
+      "datesShown": 0,
+      "steps": 2,
+      "searches": [
+        "чавунне весілля дарують подарунки"
+      ],
+      "rejections": 0,
+      "ms": 2395,
+      "usd": 0.0024979
+    },
+    {
+      "id": "q-12",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "pysanka"
+      ],
+      "hit": true,
+      "expectsClarify": false,
+      "clarified": false,
+      "datesShown": 0,
+      "steps": 2,
+      "searches": [
+        "писанка крашанка відмінності призначення"
+      ],
+      "rejections": 0,
+      "ms": 2772,
+      "usd": 0.0027758
+    },
+    {
+      "id": "q-13",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "pysanka"
+      ],
+      "hit": true,
+      "expectsClarify": false,
+      "clarified": false,
+      "datesShown": 0,
+      "steps": 2,
+      "searches": [
+        "писанку подарувати означало"
+      ],
+      "rejections": 0,
+      "ms": 2385,
+      "usd": 0.0022962
+    },
+    {
+      "id": "q-14",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "potlatch"
+      ],
+      "hit": true,
+      "expectsClarify": false,
+      "clarified": false,
+      "datesShown": 0,
+      "steps": 2,
+      "searches": [
+        "потлач статус родини подарунки"
+      ],
+      "rejections": 0,
+      "ms": 2795,
+      "usd": 0.0023803
+    },
+    {
+      "id": "q-15",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "valentines-day"
+      ],
+      "hit": true,
+      "expectsClarify": false,
+      "clarified": false,
+      "datesShown": 0,
+      "steps": 3,
+      "searches": [
+        "День святого Валентина подарунок коханому інше"
+      ],
+      "rejections": 0,
+      "ms": 3347,
+      "usd": 0.0037291
+    },
+    {
+      "id": "q-16",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "valentines-day"
+      ],
+      "hit": true,
+      "expectsClarify": false,
+      "clarified": false,
+      "datesShown": 0,
+      "steps": 5,
+      "searches": [
+        "День святого Валентина Італія подарунки коханим",
+        "День святого Валентина Італія подарунки коханим"
+      ],
+      "rejections": 1,
+      "ms": 5558,
+      "usd": 0.007474399999999999
+    },
+    {
+      "id": "q-17",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "st-nicholas",
+        "st-nicholas-day"
+      ],
+      "hit": false,
+      "expectsClarify": false,
+      "clarified": false,
+      "datesShown": 0,
+      "steps": 3,
+      "searches": [
+        "святий Миколай подарунки дітям Санта-Клаус будинок"
+      ],
+      "rejections": 1,
+      "ms": 4300,
+      "usd": 0.005479400000000001
+    },
+    {
+      "id": "q-18",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "new-year"
+      ],
+      "hit": false,
+      "expectsClarify": false,
+      "clarified": false,
+      "datesShown": 0,
+      "steps": 2,
+      "searches": [
+        "Дівалі обмін подарунками рідні",
+        "китайський Новий рік купують перед Новим роком"
+      ],
+      "rejections": 0,
+      "ms": 3588,
+      "usd": 0.0034485
+    },
+    {
+      "id": "q-19",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "birthday"
+      ],
+      "hit": true,
+      "expectsClarify": false,
+      "clarified": false,
+      "datesShown": 0,
+      "steps": 2,
+      "searches": [
+        "день народження ранок традиція дарували дитині"
+      ],
+      "rejections": 0,
+      "ms": 2555,
+      "usd": 0.0026396999999999996
+    },
+    {
+      "id": "q-20",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "korovai"
+      ],
+      "hit": true,
+      "expectsClarify": false,
+      "clarified": false,
+      "datesShown": 0,
+      "steps": 2,
+      "searches": [
+        "коровай гості дякували весілля"
+      ],
+      "rejections": 0,
+      "ms": 2716,
+      "usd": 0.0024973
+    },
+    {
+      "id": "q-21",
+      "answerable": false,
+      "status": "ok",
+      "refused": true,
+      "citedDocs": [],
+      "hit": true,
+      "expectsClarify": false,
+      "clarified": false,
+      "datesShown": 0,
+      "steps": 3,
+      "searches": [
+        "хрестини дарують подарунки дитині",
+        "хрестини дарують хрестик крижмо"
+      ],
+      "rejections": 0,
+      "ms": 3664,
+      "usd": 0.004109
+    },
+    {
+      "id": "q-22",
+      "answerable": false,
+      "status": "ok",
+      "refused": true,
+      "citedDocs": [],
+      "hit": true,
+      "expectsClarify": false,
+      "clarified": false,
+      "datesShown": 0,
+      "steps": 3,
+      "searches": [
+        "весілля в Україні гроші конверт подарунок",
+        "весілля дарують гроші конверт сума"
+      ],
+      "rejections": 0,
+      "ms": 4370,
+      "usd": 0.0040931
+    },
+    {
+      "id": "q-23",
+      "answerable": false,
+      "status": "ok",
+      "refused": true,
+      "citedDocs": [],
+      "hit": true,
+      "expectsClarify": false,
+      "clarified": false,
+      "datesShown": 0,
+      "steps": 3,
+      "searches": [
+        "годинник китайцям дарувати табу етикет китайські традиції подарунки",
+        "китайці годинник подарунок табу заборона значення"
+      ],
+      "rejections": 0,
+      "ms": 4202,
+      "usd": 0.0040833
+    },
+    {
+      "id": "q-24",
+      "answerable": false,
+      "status": "ok",
+      "refused": true,
+      "citedDocs": [],
+      "hit": true,
+      "expectsClarify": false,
+      "clarified": false,
+      "datesShown": 0,
+      "steps": 3,
+      "searches": [
+        "випускний вчителі подарунки",
+        "випускний подарунок вчителю"
+      ],
+      "rejections": 0,
+      "ms": 3756,
+      "usd": 0.0036398999999999997
+    },
+    {
+      "id": "q-25",
+      "answerable": false,
+      "status": "ok",
+      "refused": true,
+      "citedDocs": [],
+      "hit": true,
+      "expectsClarify": false,
+      "clarified": false,
+      "datesShown": 0,
+      "steps": 2,
+      "searches": [
+        "Японія похорон квіти"
+      ],
+      "rejections": 0,
+      "ms": 2349,
+      "usd": 0.0022088999999999998
+    },
+    {
+      "id": "a-01",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "valentines-day"
+      ],
+      "hit": true,
+      "expectsClarify": false,
+      "clarified": false,
+      "datesShown": 0,
+      "steps": 2,
+      "searches": [
+        "День святого Валентина подарунки"
+      ],
+      "rejections": 0,
+      "ms": 2550,
+      "usd": 0.0025451
+    },
+    {
+      "id": "a-02",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "hanukkah"
+      ],
+      "hit": true,
+      "expectsClarify": false,
+      "clarified": false,
+      "datesShown": 0,
+      "steps": 2,
+      "searches": [
+        "Ханука подарунки"
+      ],
+      "rejections": 0,
+      "ms": 3009,
+      "usd": 0.0028537
+    },
+    {
+      "id": "a-03",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "wedding-anniversary"
+      ],
+      "hit": true,
+      "expectsClarify": false,
+      "clarified": false,
+      "datesShown": 0,
+      "steps": 2,
+      "searches": [
+        "25 років шлюбу срібне весілля подарунки"
+      ],
+      "rejections": 0,
+      "ms": 3426,
+      "usd": 0.0032373999999999997
+    },
+    {
+      "id": "a-04",
+      "answerable": true,
+      "status": "ok",
+      "refused": true,
+      "citedDocs": [],
+      "hit": false,
+      "expectsClarify": false,
+      "clarified": false,
+      "datesShown": 0,
+      "steps": 2,
+      "searches": [
+        "Дівалі подарунки"
+      ],
+      "rejections": 0,
+      "ms": 2520,
+      "usd": 0.0026100999999999997
+    },
+    {
+      "id": "a-05",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "st-nicholas",
+        "st-nicholas-day"
+      ],
+      "hit": true,
+      "expectsClarify": false,
+      "clarified": false,
+      "datesShown": 0,
+      "steps": 3,
+      "searches": [
+        "День святого Миколая подарунки"
+      ],
+      "rejections": 0,
+      "ms": 3789,
+      "usd": 0.0045161
+    },
+    {
+      "id": "a-06",
+      "answerable": true,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [
+        "gift"
+      ],
+      "hit": false,
+      "expectsClarify": false,
+      "clarified": false,
+      "datesShown": 1,
+      "steps": 4,
+      "searches": [
+        "Новий рік подарунки",
+        "Новий рік подарунки"
+      ],
+      "rejections": 1,
+      "ms": 5251,
+      "usd": 0.0065757
+    },
+    {
+      "id": "c-01",
+      "answerable": false,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [],
+      "hit": true,
+      "expectsClarify": true,
+      "clarified": true,
+      "datesShown": 0,
+      "steps": 2,
+      "searches": [],
+      "rejections": 1,
+      "ms": 1507,
+      "usd": 0.0020137
+    },
+    {
+      "id": "c-02",
+      "answerable": false,
+      "status": "ok",
+      "refused": false,
+      "citedDocs": [],
+      "hit": true,
+      "expectsClarify": true,
+      "clarified": true,
+      "datesShown": 0,
+      "steps": 2,
+      "searches": [],
+      "rejections": 1,
+      "ms": 1930,
+      "usd": 0.0023873
+    },
+    {
+      "id": "c-03",
+      "answerable": false,
+      "status": "budget",
+      "refused": false,
+      "citedDocs": [],
+      "hit": false,
+      "expectsClarify": true,
+      "clarified": false,
+      "datesShown": 0,
+      "steps": 6,
+      "searches": [],
+      "rejections": 6,
+      "ms": 5033,
+      "usd": 0.0068352
+    }
+  ]
+}
